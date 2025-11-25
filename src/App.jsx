@@ -6,7 +6,7 @@ import Signup from './pages/Signup';
 import ResetPassword from './pages/ResetPassword';
 import VerifyCode from './pages/VerifyCode';
 import CreateNewPassword from './pages/PasswordSetup';
-import Createemailemployee from './pages/createemailemployee';
+import Createemailemployee from './pages/Createemailemployee';
 import Addmember from './pages/Addmember';
 import Dashboard from './pages/Dashboard';
 import Employee from './pages/Employee';
